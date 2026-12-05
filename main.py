@@ -1,6 +1,26 @@
 import os
 
-ENTRY = 'It lives in Drafts, that grey little country\nwhere nothing is ever quite said.\nI typed: come home, the kettle is still warm —\nthen watched the cursor blink instead.\n\nYour name still sits at the top of the screen,\na porch light left on in the rain.\nEvery saved word is a chair pulled out\nfor someone who never came.\n\nI have read it on trains, in queues, at 3 a.m.,\nthe way you tongue a loosened tooth —\nnot to send it. Just to prove\nit still hurts in the shape of the truth.\n\nSo here it stays, unsent and exact,\nthe truest thing I own:\na door I built, and locked, and loved,\nand never let you through.'
+# The poem: sixteen lines about the last message that never got sent,
+# kept in Drafts and reread instead of delivered.
+ENTRY = """It lives in Drafts, that grey little country
+where nothing is ever quite said.
+I typed: come home, the kettle is still warm —
+then watched the cursor blink instead.
+
+Your name still sits at the top of the screen,
+a porch light burning through the rain.
+Every saved word is a chair pulled out
+for someone who never came.
+
+I have read it on trains, in queues, at 3 a.m.,
+the way you tongue a loosened tooth —
+not to send it. Just to prove
+it still hurts in the shape of the truth.
+
+So here it stays, unsent and exact,
+the truest thing I own:
+a door I built, and locked, and loved,
+and never let you through."""
 
 
 def main():
